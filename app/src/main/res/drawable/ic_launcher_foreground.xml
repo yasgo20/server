@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Isometric server block top face -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M54,24 L78,37 L54,50 L30,37 Z" />
+    <!-- Top face grid accent -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,28 L71,37 L54,46 L37,37 Z" />
+    <!-- Left server rack face -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M30,37 L54,50 L54,82 L30,69 Z" />
+    <!-- Right server rack face -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,50 L78,37 L78,69 L54,82 Z" />
+    <!-- Server rack slots (left face) -->
+    <path
+        android:fillColor="#334155"
+        android:pathData="M34,45 L50,53.5 L50,57.5 L34,49 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M34,54 L50,62.5 L50,66.5 L34,58 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M34,63 L50,71.5 L50,75.5 L34,67 Z" />
+    <!-- Glowing emerald status LEDs -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M36,47.5 L39,49.1 L39,51.1 L36,49.5 Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M36,56.5 L39,58.1 L39,60.1 L36,58.5 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M36,65.5 L39,67.1 L39,69.1 L36,67.5 Z" />
+    <!-- Right face signal bars -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M59,64 L62,62.4 L62,72 L59,73.6 Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M65,57 L68,55.4 L68,69 L65,70.6 Z" />
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M71,50 L74,48.4 L74,66 L71,67.6 Z" />
+</vector>

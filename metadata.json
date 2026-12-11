@@ -1,0 +1,6 @@
+{
+  "name": "BlockHost",
+  "description": "Host Minecraft Java Edition servers with optional Bedrock cross-play directly on Android — 100% free, open-source, no ads or tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
